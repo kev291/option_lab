@@ -4,7 +4,7 @@ import math
 
 import pytest
 
-from src.pricing import (
+from option_lab.pricing import (
     bsm_greeks,
     bsm_price,
     d1_d2,

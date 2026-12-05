@@ -1,1 +1,1 @@
-"""Core quantitative options pricing, Greeks, and strategy analysis package."""
+"""Compatibility package for existing pricing imports."""
